@@ -1,0 +1,3 @@
+{
+  "CadenaConexion": "Server=(localdb)\\MSSQLLocalDB;Database=FarmaRed;Integrated Security=True;TrustServerCertificate=True"
+}
